@@ -5,8 +5,10 @@ This is a list with example codes:
 - [Using Sketch for modularized applications.][2]
 - [Using class to handle events][3]
 - [Record registers in Redis Server][4]
+- [Send freeswitch events via websocket][5]
 
-[1]:https://github.com/Otoru/jaspion/blob/master/examples/monitoring_an_extension.py
-[2]:https://github.com/Otoru/jaspion/blob/master/examples/how_to_use_Sketch.py
+[1]: https://github.com/Otoru/jaspion/blob/master/examples/monitoring_an_extension.py
+[2]: https://github.com/Otoru/jaspion/blob/master/examples/how_to_use_Sketch.py
 [3]: https://github.com/Otoru/jaspion/blob/master/examples/how_to_use_a_class_handler.py
 [4]: https://github.com/Otoru/jaspion/blob/master/examples/record_registers_in_redis.py
+[5]: https://github.com/Otoru/jaspion/blob/master/examples/freeswitch_events_to_websocket.py
